@@ -1,60 +1,140 @@
-# 👋 Hi, I'm James
+<div align="center">
 
-🎓 **MSc Artificial Intelligence & Data Science**  
-📍 **Based in the UK**  
-💻 **Passionate about AI, Machine Learning, predictive tasks, and Open-Source Development**  
+# 👋 Hi, I'm James Simmill
 
----
+### AI Trainer | Data Scientist | Applied AI & LLMs
 
-## 🚀 **About Me**
-- 🎓 MSc in Artificial Intelligence & Data Science (Distinction)
-- 🤖 Experience with **Machine Learning, Deep Learning, and Data Analytics**
-- 💾 Skilled in **Python, SQL, and R**
-- 📊 Strong background in **Data Visualization (Matplotlib, Seaborn, Power BI)**
+🎓 **MSc Artificial Intelligence & Data Science — Distinction**  
+📍 **United Kingdom**
 
----
+I build, evaluate, and improve practical **AI systems, LLM workflows, automation, and data-driven solutions**.
 
-## 🔥 **GitHub Stats**
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Jamess200&show_icons=true&theme=tokyonight)
+[LinkedIn](https://www.linkedin.com/in/james-simmill-a2459a194)
+
+</div>
 
 ---
 
-## 📌 **Pinned Projects**
+## 👨‍💻 About Me
 
-### 🔹 [BirdNET Project](https://github.com/Jamess200/BirdnetProject)
-- 🧠 **Leveraged AI (BirdNET Model)** to identify bird species from audio recordings
-- 🎵 **Processed bird songs into structured CSV data** for scientific analysis
-- 📊 **Applied statistical techniques (ANOVA, Confusion Matrices)** to evaluate model accuracy
-- 🔬 **Compared AI detections vs. human observations** to assess model performance
-- 🚀 **Developed Jupyter notebooks** with visualization tools (heatmaps, histograms, and correlation plots)
+I'm an **AI Trainer and Data Scientist** currently working with production AI systems and LLM-based assistants.
 
-### 🔹 [FoodBank Video Creator](https://github.com/Jamess200/FoodBank)
-- 🛠 **Built a Python-based tool** to create time-lapse videos from images
-- 🎥 **Used OpenCV** for image processing
-- ✅ **Showcased at Harper Adams University**
+My work sits at the intersection of **Artificial Intelligence, Data Science, Automation, and Software Integration**. I enjoy turning AI prototypes into systems that can solve real operational problems reliably.
 
-### 🔹 [Community Fridge Food Waste Data Dashboard](https://github.com/HAUCommunityFridge/James_FoodWasteData)
-- 🛠 **Processed and cleaned food transaction data** from HTML reports
-- 🍽️ **Analyzed food waste reduction** in a community fridge initiative
-- 📊 **Developed an interactive data dashboard** using Quarto and R
-- 📈 **Visualized trends** using time-series analysis, bar charts, and cumulative metrics
-- 🔗 **Hosted online [here](https://haucommunityfridge.github.io/James_FoodWasteData/FoodWasteDataDashboard.html)
-for easy access** to stakeholders
+- 🤖 Evaluate and improve production **LLM assistants and AI workflows**
+- 🧠 Refine **system prompts, instructions, tool usage, and model behaviour**
+- 🔌 Build and test **AI automations, APIs, and MCP integrations**
+- 🔍 Investigate production issues using **SQL, logs, Azure, and KQL**
+- 📊 Apply **machine learning, statistical analysis, and data visualisation**
+- 🎓 MSc **Artificial Intelligence & Data Science with Distinction**
+- 🚀 Interested in **Applied AI, AI Engineering, Data Science, Agents, and Automation**
 
 ---
 
-## 🛠 **Tech Stack & Tools**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
----
+## 🎯 Current Focus
 
-## 📫 **Connect With Me**
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/james-simmill-a2459a194/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jamiepsimmill@icloud.com)
+I'm particularly interested in building AI systems that can move beyond simple chat interfaces and perform useful work through:
+
+**LLM Evaluation • AI Agents • Prompt Engineering • Tool Calling • MCP • Workflow Automation • API Integration • Data Analysis • Machine Learning**
+
+I'm also developing practical AI automation workflows involving structured lead processing, AI classification, summarisation, suggested responses, and human-in-the-loop decision making.
 
 ---
 
+## 🛠️ Tech Stack
+
+### Languages
+**Python** • **SQL** • **R**
+
+### AI & Machine Learning
+**OpenAI API** • **Large Language Models (LLMs)** • **Prompt Engineering** • **Machine Learning** • **NLP** • **Model Evaluation** • **scikit-learn**
+
+### Data & Analytics
+**Pandas** • **NumPy** • **Matplotlib** • **Seaborn** • **Power BI** • **Statistical Analysis** • **Data Visualisation**
+
+### AI Systems & Automation
+**MCP** • **REST APIs** • **Microsoft Graph** • **Make** • **JSON** • **Workflow Automation**
+
+### Cloud & Development
+**Microsoft Azure** • **KQL** • **AWS** • **Git** • **GitHub** • **Jupyter** • **Google Colab**
+
+### Additional Tools
+**OpenCV** • **Quarto** • **Plotly** • **RStudio**
+
+---
+
+## 🚀 Featured Projects
+
+### 🐦 [BirdNET — AI Bird-Song Analysis](https://github.com/Jamess200/BirdnetProject)
+
+Applied an AI-powered bioacoustics model to analyse bird-song recordings and evaluate automated species identification.
+
+**Highlights:**
+- Processed audio recordings using the **BirdNET AI model**
+- Converted detections into structured datasets for analysis
+- Compared **AI detections against human observations**
+- Evaluated model performance using **confusion matrices, sensitivity, specificity, and detection metrics**
+- Applied statistical analysis including **ANOVA**
+- Built visualisations including **heatmaps, histograms, box plots, and correlation analysis**
+
+**Tech:** Python • Jupyter • BirdNET • Statistical Analysis • Data Visualisation
+
+---
+
+### 🥗 [Community Fridge Food Waste Dashboard](https://github.com/HAUCommunityFridge/James_FoodWasteData)
+
+Developed an interactive data pipeline and dashboard to analyse the impact of a university community-fridge initiative.
+
+**Highlights:**
+- Extracted and cleaned transaction data from **HTML/ePOS reports**
+- Built reusable data-transformation workflows
+- Analysed food distribution, usage, and waste-reduction trends
+- Created an interactive stakeholder-facing **Quarto dashboard**
+- Visualised time-series, cumulative, category, and user metrics
+- Deployed the final dashboard online through **GitHub Pages**
+
+**Tech:** R • Quarto • tidyverse • Plotly • Data Cleaning • Data Visualisation
+
+🔗 **Live Dashboard:**  
+https://haucommunityfridge.github.io/James_FoodWasteData/FoodWasteDataDashboard.html
+
+---
+
+### 🎥 [FoodBank Video Creator](https://github.com/Jamess200/FoodBank)
+
+Built a Python application to automatically convert image sequences into time-lapse videos for a food sustainability project.
+
+**Highlights:**
+- Automated image-sequence processing
+- Generated time-lapse video output programmatically
+- Used **OpenCV** for image and video processing
+- Developed for and demonstrated at **Harper Adams University**
+
+**Tech:** Python • OpenCV • Image Processing • Automation
+
+---
+
+## 💡 Areas I'm Interested In
+
+🤖 **Applied Artificial Intelligence**  
+🧠 **Large Language Models & AI Agents**  
+⚙️ **AI Workflow Automation**  
+📊 **Data Science & Analytics**  
+🔌 **API & Tool-Integrated AI Systems**  
+📈 **Machine Learning & Predictive Modelling**
+
+---
+
+## 🤝 Connect With Me
+
+I'm always interested in discussing **AI, Data Science, LLM applications, automation, and interesting technical projects**.
+
+💼 [LinkedIn](https://www.linkedin.com/in/james-simmill-a2459a194)
+
+---
+
+<div align="center">
+
+### Building practical AI systems that turn data and language models into useful tools.
+
+</div>
