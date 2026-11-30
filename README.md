@@ -65,6 +65,24 @@ I'm also developing practical AI automation workflows involving structured lead 
 
 ## 🚀 Featured Projects
 
+### 🌍 [Evidence Map — EU Agri-Food Research Network](https://github.com/Jamess200/evidence-map-agrifood)
+
+Built a reproducible pipeline and live website that maps the membership of an EU COST Action research network across 40+ countries.
+
+**Highlights:**
+- Cleaned and profiled membership data exported from Excel
+- Matched country names to map shapes with an **exact → alias → fuzzy** matcher
+- Built an interactive **Plotly choropleth** with a metric dropdown and hover details
+- Published an **accessible, screen-reader-friendly** summary page with full data tables
+- Deployed the site through **GitHub Pages**
+
+**Tech:** Python • Pandas • Plotly • RapidFuzz • GitHub Pages
+
+🔗 **Live Site:**  
+https://jamess200.github.io/evidence-map-agrifood/
+
+---
+
 ### 🐦 [BirdNET — AI Bird-Song Analysis](https://github.com/Jamess200/BirdnetProject)
 
 Applied an AI-powered bioacoustics model to analyse bird-song recordings and evaluate automated species identification.
